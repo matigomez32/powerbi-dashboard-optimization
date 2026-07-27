@@ -7,5 +7,3 @@ Optimización visual e interfaz de un panel de ventas, enfocada en **jerarquía 
 - **Limpieza:** Se eliminaron bordes, fondos y ejes redundantes.
 - **Color:** Paleta neutra con color de acento solo para datos críticos.
 
----
-*Archivo del proyecto: `Dashboard_Ventas_Profesional.pbix`*
